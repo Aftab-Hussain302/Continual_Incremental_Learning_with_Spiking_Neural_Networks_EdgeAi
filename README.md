@@ -150,12 +150,17 @@ This regenerates `fig_convergence_cross_dataset`, `fig_perclass_all_datasets`
 If you use this code in your research, please cite:
 
 ```bibtex
-@inproceedings{hussain2026snnneuroedge,
-  author    = {Hussain, Aftab and Ferscha, Alois},
-  title     = {{SNN-NeuroEdge}: Federated Continual Learning on Neuromorphic Edge},
-  booktitle = {Proceedings of the 13th IEEE International Conference on Intelligent Systems (IS'26)},
-  year      = {2026},
-  note      = {To appear}
+@INPROCEEDINGS{11727287,
+  author={Hussain, Aftab and Ferscha, Alois},
+  booktitle={2026 IEEE 13th International Conference on Intelligent Systems (IS)}, 
+  title={SNN-NeuroEdge: Federated Continual Learning on Neuromorphic Edge}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-8},
+  keywords={Modeling;Printing;Training;Convolutional neural networks;Federated learning;Learning (artificial intelligence);Accuracy;Quantization (signal);Neuromorphics;Warehousing;Spiking Neural Networks;Neuromorphic Computing;Federated Learning;Continual Learning;Edge AI},
+  doi={10.1109/IS71416.2026.11727287}}
+
 }
 ```
 
